@@ -1,4 +1,3 @@
-## SIMPUS REST API
 Resource dalam REST API ini terdiri dari 4 Modules :
 * Pasien
 * Pelayanan / Kunjungan
